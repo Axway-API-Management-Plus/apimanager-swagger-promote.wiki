@@ -80,4 +80,5 @@ __Update__
 * Import the new Swagger-API-Spec + Contract as on _Create_ including all settings
 * Call "Upgrade access to new API" using the "old" API and provide access to just "imported" API
 * Unpublish the old API
-*  
+* Publish the new API
+* Delete the old API (this could be implemented based on a parameter in the API-Contract)
