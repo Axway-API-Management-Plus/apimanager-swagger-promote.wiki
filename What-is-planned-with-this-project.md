@@ -54,8 +54,9 @@ __To be clear: This is WIP or what the plan for this project is.__
 
 ### For that the following is needed:
 __General__
-* API-Manager (API-Manager Host, Port, User, Password) parameters must be externalized to be used flexible.
+* API-Manager (API-Manager Host, Port, User, Password) parameters must be externalized to be used flexible in CI/CD.
 * the API-Contract must support "stages", for information different between each (PROD vs. PRE-PROD)
+  * this should done using overrides (e.g. contract.prod.json vs. contract.preprod.json) only including the changed parameters.
 * this staging information should be maintained in the same file, that the Developer needs to maintains only 1 file
 * initially it must support API-Create & API-Update
 * return with proper Return-Codes on all actions to provide feedback to the CI/CD-Tool
