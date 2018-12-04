@@ -1,7 +1,7 @@
 This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x.
 
-[All pages](/pages)
+[General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/General-Information)
 
-[What's planned with this project?](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/What-is-planned-with-this-project)
+[Control API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract)
 
-[Integration tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Integration-Tests)
+[Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests)
