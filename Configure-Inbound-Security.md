@@ -28,11 +28,11 @@ This is a dedicated page for the API-Contract to explain how to configure the di
    ]
 }
 ```
-Explained fields:
-"name":"_default" - Don't change this. Will be used to identify this profile, as the main API-Security profile
-"isDefault":true - Don't change this. Basically the same as before
-"devices" - As of today, only one security device is supported. Don't add additional devices
-"order":0 - Don't change this.
-"takeFrom": - Can be HEADER or QUERY
+Explained fields:  
+**"name":"_default"** - Don't change this. Will be used to identify this profile, as the main API-Security profile  
+**"isDefault":true** - Don't change this. Basically the same as before  
+**"devices"** - As of today, only one security device is supported. Don't add additional devices  
+**"order":0** - Don't change this.  
+**"takeFrom"** - Can be HEADER or QUERY  
 
 From here: TODO
