@@ -1,6 +1,16 @@
-This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the option to declare an "__Desired__" API state, which will be replicated into the API-Manager to become the actual state. 
+This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the option to declare an "__Desired__" API state, which will be replicated into the API-Manager to become the actual state.
 
-All necessary actions will be performed using the API-Manager REST-API to get the desired state replicated into the API-Manager. This even includes state-changes, re-publishing or deleting an API.
+To achieve that it compares the __desired__ with the __actual__ stage and performs all necessary actions using the API-Manager REST-API to replicate the state into the API-Manager. This even includes state-changes, re-publishing or deleting an API. 
+It should help to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
+1. API-Developer generates / creates the API-Swagger-Definition
+2. Additionally he maintains the API-Control to control API-Security, used Tags, Custom-Properties, ...
+3. when he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager
+5. API-Developer can go to API-Manager, see his API, can subscribe to it, test it
+6. now he can do changes in the Swagger-File or API-Contract, once checked in, changes are replicated again
+7. existing API-Subscription incl. API-Keys, Credentials, etc. will stay
+8. API-Developer can continue testing without the need to re-subscribe
+9. If the API is ready for the upstream environment: API-Developer provides optional staging information (for instance to declare different API-Security in Prod than in Integration)
+10. Once committed, a dedicated CI/CD workflow can promote it to the Upstream environments (e.g. with special permissions)
 
 The following documentation (is still under construction) will help you to understand how to effectively use this project. 
 
