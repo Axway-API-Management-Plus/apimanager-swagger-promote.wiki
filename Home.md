@@ -1,4 +1,4 @@
-This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the option to declare an "__Desired__" API state, which will be replicated into the API-Manager to become the actual state.
+This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the ability to declare an "__desired__" API state, which will be replicated into the API-Manager to become the __actual__ API state.
 
 To achieve that it compares the __desired__ with the __actual__ stage and performs all necessary actions using the API-Manager REST-API to replicate the state into the API-Manager. This even includes state-changes, re-publishing or deleting an API. 
 It should help to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
