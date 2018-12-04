@@ -30,3 +30,5 @@ The following documentation (is still under construction) will help you to under
 [Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
 [Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests) - Validate the tool is compatible with your API-Manager version
+
+[Learn more what else is planned](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/What-else-is-planned%3F) in this project in the near future.
