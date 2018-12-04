@@ -4,7 +4,7 @@ You need the following:
 - an API-Manager Version 7.X up & running
   - the project has been tested with version 7.6.2 SP2 (you can verify compatibility yourself as described [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests))
 - an environment to execute a very simple Shell-Script, which wraps a Java-Program
-- an installed Java Runtime Environment 8 or higher
+- an installed Java Runtime Environment 8 or higher and JAVA_HOME configured
 - the machine must have access to the API-Manager REST-API on Default-Port: 8075
 
 Download: 
