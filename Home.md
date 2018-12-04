@@ -8,4 +8,4 @@ The following documentation will help you to understand how to effectively use t
 
 [Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
-[Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests) - You want to make sure the program is compatible with your API-Manager version. Test is with the existing integration tests
+[Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests) - Validate the tool is compatible with your API-Manager version
