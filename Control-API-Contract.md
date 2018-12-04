@@ -18,16 +18,18 @@ This can be extended about additional API-Configuration settings as explained on
 ### API-General basic settings
 **name** - Just the name of the API. Can be changed at any time  
 **path** - This is key, as it's used to identify the existing __actual__ API in API-Manager. When changed a new API is created  
-**state** - Defines the state of the API. Supported: unpublished, published, deprecated, retired & deleted
-**summary** - The API-Summary line
-**image** - Provide the name of the image. The file must stored in the same directory as the Swagger and Contract
-**version** - Is no key information. Can be changed and will be set even to an existing API found based on the path
-**organization** - The organization this API should belong to
-**descriptionType** - What kind of description to be used: original, manual, url or markdown
-**descriptionManual** - When type: manual, the provided API Markdown description
-**descriptionUrl** - When type: url, points to the URL containing the API-Description
-**descriptionMarkdown** - When type: markdown, must start with a ${env.PROPERTY} resolving to a location on HDD
-**vhost** - The V-Host this API should be exposed when Published
+**state** - Defines the state of the API. Supported: unpublished, published, deprecated, retired & deleted  
+**summary** - The API-Summary line  
+**image** - Provide the name of the image. The file must stored in the same directory as the Swagger and Contract  
+**version** - Is no key information. Can be changed and will be set even to an existing API found based on the path  
+**organization** - The organization this API should belong to  
+**descriptionType** - What kind of description to be used: original, manual, url or markdown  
+**descriptionManual** - When type: manual, the provided API Markdown description  
+**descriptionUrl** - When type: url, points to the URL containing the API-Description  
+**descriptionMarkdown** - When type: markdown, must start with a ${env.PROPERTY} resolving to a location on HDD  
+**vhost** - The V-Host this API should be exposed when Published  
+
+Please see the sample: samples/complete-config.json for further reference.
 
 ### Tags
 The tags are provided at the root level of the API-Definition. 
