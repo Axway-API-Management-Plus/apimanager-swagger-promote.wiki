@@ -1,4 +1,4 @@
-The intention of this project is to simplify the DevOps approach when using Axway API-Manager Version 7.x. 
+This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x.
 
 [All pages](/pages)
 
