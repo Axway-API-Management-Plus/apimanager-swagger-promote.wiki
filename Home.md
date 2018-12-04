@@ -25,6 +25,8 @@ The following documentation (is still under construction) will help you to under
 
 [Control API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract) - How to control the API in API-Manager with the API-Contract 
 
+[Swagger File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Swagger-File) - Some details how the Swagger-File is handled
+
 [Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
 [Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests) - Validate the tool is compatible with your API-Manager version
