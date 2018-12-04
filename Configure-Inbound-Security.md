@@ -1,4 +1,4 @@
-This is a dedicated page for the API-Contract to explain how to configure the different API Inbound-Security options. Most of the field are self-explanatory, hence only relevant fields are explain underneath the example:
+This is a dedicated page for the [API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract) to explain how to configure the different API Inbound-Security options. Most of the fields are self-explanatory, hence only relevant fields are explain underneath the example:
 
 ### API-Key security
 ```json
