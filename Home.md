@@ -1,7 +1,12 @@
+### What is does
+
 This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the ability to declare an "__desired__" API state, which will be replicated into the API-Manager to become the __actual__ API state.
 
-To achieve that it compares the __desired__ with the __actual__ stage and performs all necessary actions using the API-Manager REST-API to replicate the state into the API-Manager. This even includes state-changes, re-publishing or deleting an API. 
-It should help to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
+To achieve this the program compares the __desired__- with the __actual__-state and performs all necessary actions, using the API-Manager REST-API, to replicate the desired state into the API-Manager. This includes state-changes, re-publishing or deleting an API, etc.
+
+### Improve the API-Developer UX
+
+It helps to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
 1. API-Developer generates / creates the API-Swagger-Definition
 2. Additionally he maintains the API-Control to control API-Security, used Tags, Custom-Properties, ...
 3. when he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager
@@ -11,6 +16,8 @@ It should help to improve the API-Developer User-Experience, as it simplifies it
 8. API-Developer can continue testing without the need to re-subscribe
 9. If the API is ready for the upstream environment: API-Developer provides optional staging information (for instance to declare different API-Security in Prod than in Integration)
 10. Once committed, a dedicated CI/CD workflow can promote it to the Upstream environments (e.g. with special permissions)
+
+### More information
 
 The following documentation (is still under construction) will help you to understand how to effectively use this project. 
 
