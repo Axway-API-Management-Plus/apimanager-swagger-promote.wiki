@@ -1,6 +1,6 @@
 This is a dedicated page for the [API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract) to explain how to configure the different API Inbound-Security options. Most of the fields are self-explanatory, hence only relevant fields are explain underneath the example:
 
-### API-Key security
+### API-Key
 ```json
 {
    "name":"API-Key secured API",
@@ -35,4 +35,37 @@ Explained fields:
 **"order":0** - Don't change this.  
 **"takeFrom"** - Can be HEADER or QUERY  
 
-From here: TODO
+### OAuth
+```json
+"securityProfiles":[
+   {
+      "name":"_default",
+      "isDefault":true,
+      "devices":[
+         {
+            "type":"oauth",
+            "name":"OAuth",
+            "order":1,
+            "properties":{
+               "tokenStore":"<key type='OAuth2StoresGroup'><id field='name' value='OAuth2 Stores'/><key type='AccessTokenStoreGroup'><id field='name' value='Access Token Stores'/><key type='AccessTokenPersist'><id field='name' value='OAuth Access Token Store'/></key></key></key>",
+               "accessTokenLocation":"HEADER",
+               "authorizationHeaderPrefix":"Bearer",
+               "accessTokenLocationQueryString":"",
+               "scopesMustMatch":"Any",
+               "scopes":"resource.WRITE, resource.READ",
+               "removeCredentialsOnSuccess":true,
+               "implicitGrantEnabled":true,
+               "implicitGrantLoginEndpointUrl":"https://localhost:8089/api/oauth/authorize",
+               "implicitGrantLoginTokenName":"access_token",
+               "authCodeGrantTypeEnabled":true,
+               "authCodeGrantTypeRequestEndpointUrl":"https://localhost:8089/api/oauth/authorize",
+               "authCodeGrantTypeRequestClientIdName":"client_id",
+               "authCodeGrantTypeRequestSecretName":"client_secret",
+               "authCodeGrantTypeTokenEndpointUrl":"https://localhost:8089/api/oauth/token",
+               "authCodeGrantTypeTokenEndpointTokenName":"access_code"
+            }
+         }
+      ]
+   }
+]
+```
