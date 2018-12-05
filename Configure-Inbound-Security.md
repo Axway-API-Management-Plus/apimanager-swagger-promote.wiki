@@ -47,7 +47,7 @@ Explained fields:
             "name":"OAuth",
             "order":1,
             "properties":{
-               "tokenStore":"<key type='OAuth2StoresGroup'><id field='name' value='OAuth2 Stores'/><key type='AccessTokenStoreGroup'><id field='name' value='Access Token Stores'/><key type='AccessTokenPersist'><id field='name' value='OAuth Access Token Store'/></key></key></key>",
+               "tokenStore":"OAuth Access Token Store",
                "accessTokenLocation":"HEADER",
                "authorizationHeaderPrefix":"Bearer",
                "accessTokenLocationQueryString":"",
