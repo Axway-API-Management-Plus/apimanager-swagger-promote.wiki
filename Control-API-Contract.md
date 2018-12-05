@@ -79,26 +79,11 @@ The settings provided in the Outbound-Profiles reflects what can be done in the 
 The program validates, that the Policies configured here are configured in API-Manager, if not an error is returned.
 
 ### CORS-Profile Settings
-_Please note:_ Potentially not fully supported yet.
+_Please note:_ At the moment only a global CORS-Profile for all methods can be configured.
 ```json
 "corsProfiles":[
    {
-      "name":"_default",
-      "isDefault":true,
-      "origins":[
-         "*"
-      ],
-      "allowedHeaders":[
-
-      ],
-      "exposedHeaders":[
-         "X-CorrelationID"
-      ],
-      "supportCredentials":false,
-      "maxAgeSeconds":0
-   },
-   {
-      "name":"TEST-Cors",
+      "name":"New CORS Profile",
       "isDefault":false,
       "origins":[
          "*"
@@ -114,3 +99,4 @@ _Please note:_ Potentially not fully supported yet.
    }
 ]
 ```
+**isDefault** - No need to change.
