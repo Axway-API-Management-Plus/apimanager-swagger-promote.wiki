@@ -5,7 +5,7 @@ https://guides.github.com/introduction/flow/
 That basically means:
 1. Fork the project to create your own copy on GitHub
 2. Make changes, as you want
-3. Build your own package with mvn clean package
+3. Build your own package with `mvn package`
 4. To make sure, your changes will not break existing functionality please see "Running tests"
 5. If you believe it makes sense to include your changes in the project, please create a Pull-Request.
 
