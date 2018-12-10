@@ -1,14 +1,26 @@
-To create an reliable and sustainable project I'm using complete end to end integration-tests right from beginning. With that End-2-End-Tests we simulate exactly the API-Developer UX, by importing a Swagger+Contract into API-Manager, validating the exposed API, do some small changes, re-importing it again and validate the exposed API has been updated.
+### Contribute to this project
+I encourage you to contribute to this project based on your needs. If you miss a certain feature, or you want to improve an error message or whatever, feel free to follow the GitHub-Process as described here: 
+https://guides.github.com/introduction/flow/
+
+That basically means:
+1. Fork the project to create your own copy on GitHub
+2. Make changes, as you want
+3. Build your own package with mvn clean package
+4. To make sure, your changes will not break existing functionality please see "Running tests"
+5. If you believe it makes sense to include your changes in the project, please create a Pull-Request.
+
+### Running tests
+To create an reliable and sustainable project I'm using a complete end to end integration-tests right from beginning. With that End-2-End-Tests the API-Developer UX is exactly simulated, by importing a Swagger+Contract into API-Manager, validating the exposed API, then maybe do some small changes, re-importing it again and validate the exposed API has been updated.
 
 For testing I'm using the Citrus-Framework and tests are executed after each build on Travis CI, where an API-Manager container is started, handling all Imports, Updates, etc. These tests are currently performed by an API-Manager 7.6.2 SP1.
 
 To verify compatibility with your API-Manager version, you can run all the integration tests locally. Just do the following very simple steps:
 - install Maven and Git on your machine
 - start an API-Manager instance (on a Container, VM, Remote, ...)
-- clone this project using git clone https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote.git
-- in the cloned project configure open the file: citrus-global-variables.properties
-  - adjusted the hostname of the API-Manager
-  - if needed adjust username + password
+- clone this project using `git clone https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote.git`
+- in the cloned project open the file: `citrus-global-variables.properties` to configure:
+  - the hostname of the API-Manager
+  - if needed the username + password
 - open a command line/shell
 - run the test with "`mvn clean verify`"
 
