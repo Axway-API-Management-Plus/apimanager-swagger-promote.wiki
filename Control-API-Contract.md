@@ -78,6 +78,31 @@ The settings provided in the Outbound-Profiles reflects what can be done in the 
 ```
 The program validates, that the Policies configured here are configured in API-Manager, if not an error is returned.
 
+### Certificates Settings
+To import certificates used for Inbound- and Outbound-Communication please add the following to your API-Contract at the Root-Level:
+```json
+"caCerts":[
+   {
+      "certFile":"/com/axway/apim/test/files/cacerts/swaggerio.crt",
+      "useForOutbound":true,
+      "useForInbound":false
+   },
+   {
+      "certFile":"/com/axway/apim/test/files/cacerts/GoDaddyRootCertificateAuthority-G2.crt",
+      "useForOutbound":true,
+      "useForInbound":false
+   },
+   {
+      "certFile":"/com/axway/apim/test/files/cacerts/GoDaddySecureCertificateAuthority-G2.crt",
+      "useForOutbound":true,
+      "useForInbound":false
+   }
+]
+```
+The provided certificate files will be automatically be uploaded to the API-Manager. You can use relative and absolute paths in combination.   
+**Import to note:** By default the API-Manager automatically downloads all required Certificates from the Backend-Services. As long, as you don't need any custom certificate there is no need to add one here.  
+However, if you need to use at least one custom certificate, this will be considered as the "desired" state and therefore all certificates are overwritten by the one you defined. That means, you have to include all certificates, when using 1 Custom-Certificate.
+
 ### CORS-Profile Settings
 _Please note:_ At the moment only a global CORS-Profile for all methods can be configured.
 ```json
