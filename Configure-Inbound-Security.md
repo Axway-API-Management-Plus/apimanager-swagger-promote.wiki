@@ -69,3 +69,48 @@ Explained fields:
    }
 ]
 ```
+
+### OAuth (External)
+```json
+"securityProfiles":[
+   {
+      "name":"_default",
+      "isDefault":true,
+      "devices":[
+         {
+            "type":"oauthExternal",
+            "name":"OAuth (External)",
+            "order":1,
+            "properties":{
+               "tokenStore":"Tokeninfo policy 1",
+               "accessTokenLocation":"HEADER",
+               "authorizationHeaderPrefix":"Bearer",
+               "accessTokenLocationQueryString":"",
+               "scopesMustMatch":"Any",
+               "scopes":"resource.WRITE, resource.READ, resource.ADMIN",
+               "removeCredentialsOnSuccess":true,
+               "implicitGrantEnabled":true,
+               "useClientRegistry":true,
+               "subjectSelector":"${oauth.token.client_id}",
+               "implicitGrantLoginEndpointUrl":"https://localhost:8089/api/oauth/authorize",
+               "implicitGrantLoginTokenName":"access_token",
+               "authCodeGrantTypeEnabled":true,
+               "authCodeGrantTypeRequestEndpointUrl":"https://localhost:8089/api/oauth/authorize",
+               "authCodeGrantTypeRequestClientIdName":"client_id",
+               "authCodeGrantTypeRequestSecretName":"client_secret",
+               "authCodeGrantTypeTokenEndpointUrl":"https://localhost:8089/api/oauth/token",
+               "authCodeGrantTypeTokenEndpointTokenName":"access_code"
+            }
+         }
+      ]
+   }
+]
+```
+Explained fields:  
+**"name":"_default"** - Don't change this. Will be used to identify this profile, as the main API-Security profile  
+**"isDefault":true** - Don't change this. Basically the same as before  
+**"devices"** - As of today, only one security device is supported. Don't add additional devices  
+**"order":0** - Don't change this.  
+**"takeFrom"** - Can be HEADER or QUERY  
+**"tokenStore"** - Please provide the name of your token-information policy
+**"subjectSelector"** - Only used, when use-client-registry is turned of.
