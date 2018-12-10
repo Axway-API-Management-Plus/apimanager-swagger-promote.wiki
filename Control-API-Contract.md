@@ -99,7 +99,7 @@ To import certificates used for Inbound- and Outbound-Communication please add t
    }
 ]
 ```
-The provided certificate files will be automatically be uploaded to the API-Manager. You can use relative and absolute paths in combination.   
+The provided certificate files will be automatically be uploaded to the API-Manager. You can use relative and absolute paths in combination. **Relative means: Relative to the given Swagger-File!!**     
 **Import to note:** By default the API-Manager automatically downloads all required Certificates from the Backend-Services. As long, as you don't need any custom certificate there is no need to add one here.  
 However, if you need to use at least one custom certificate, this will be considered as the "desired" state and therefore all certificates are overwritten by the one you defined. That means, you have to include all certificates, when using 1 Custom-Certificate.
 
