@@ -26,8 +26,6 @@ usage: Swagger-Import -a <./swagger.xyz.json> -c <./api_contract.json> [-f <true
  -u,--username <apiadmin>              Username used to authenticate
 You may run one of the samples
 scripts/run-swagger-import.sh -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme
-```json
+```
 
-The core concept is to control the API configuration, such as security, the image to be used, etc. inside API-Manager with the given API-Contract. Learn more about this [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract).
-
-With that, you are good to go, reading details about the [API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract).
+The core concept is to control the API configuration, such as security, the image to be used, etc. inside API-Manager with the provided API-Contract in JSON. Learn more about this [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract).
