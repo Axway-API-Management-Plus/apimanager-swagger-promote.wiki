@@ -20,7 +20,7 @@ This can be extended about additional API-Configuration settings as explained on
 **path** - This is key, as it's used to identify the existing __actual__ API in API-Manager. When changed a new API is created  
 **state** - Defines the state of the API. Supported: unpublished, published, deprecated, retired & deleted  
 **summary** - The API-Summary line  
-**image** - Provide the name of the image. The file must stored in the same directory as the Swagger and Contract  
+**image** - Provide the name of the image. The file must be stored either in the same directory as the Swagger or relative to it. 
 **version** - Is no key information. Can be changed and will be set even to an existing API found based on the path  
 **organization** - The organization this API should belong to  
 **descriptionType** - What kind of description to be used: original, manual, url or markdown  
