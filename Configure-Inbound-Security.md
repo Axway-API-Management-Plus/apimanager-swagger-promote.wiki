@@ -1,4 +1,4 @@
-This is a dedicated page for the [API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract) to explain how to configure the different API Inbound-Security options. Most of the fields are self-explanatory, hence only relevant fields are explain underneath the example. As the Security-Profiles configured here are used by the API-Manager, please review the Axway standard documentation for further information:
+This is a dedicated page for the [API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract) to explain how to configure the different API Inbound-Security options. Most of the fields are self-explanatory, hence only relevant fields are explained underneath the example. As the Security-Profiles configured here are used by the API-Manager, please review the Axway standard documentation for further information:
 [Configure Inbound request settings](https://docs.axway.com/bundle/APIManager_762_APIMgmtGuide_allOS_en_HTML5/page/Content/APIManagementGuideTopics/api_mgmt_virtualize_web.htm#configure_inbound_request_settings)
 
 ### API-Key
