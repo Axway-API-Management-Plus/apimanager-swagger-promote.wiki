@@ -1,0 +1,1 @@
+Starting from version 1.1 the API-Developer has the ability to control the System-API- and Application-
