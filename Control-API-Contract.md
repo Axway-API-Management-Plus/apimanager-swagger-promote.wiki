@@ -125,3 +125,6 @@ _Please note:_ At the moment only a global CORS-Profile for all methods can be c
 ]
 ```
 **isDefault** - No need to change.
+
+### Quota setup
+Please refer to [Configute API-Quotas](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Configure-API-Quotas)
