@@ -1,1 +1,40 @@
-Starting from version 1.1 the API-Developer has the ability to control the System-API- and Application-
+Starting from version 1.1 the API-Developer has the ability to control the System- and Application-Default-Quota for his API directly in the API-Contract. 
+
+Please note, that API-Method specific quota is not yet supported. 
+
+To add quota configuration to the API-Contract the following can be added to the contract:
+```json
+{
+   "name":"My API with some Quotas",
+   "path":"/v1/my/api",
+   "state":"published",
+   "version":"1.0.1",
+   "organization":"API Development",
+   "applicationQuota":{
+      "restrictions":[
+         {
+            "method":"*",
+            "type":"throttlemb",
+            "config":{
+               "period":"hour",
+               "mb":50,
+               "per":1
+            }
+         }
+      ]
+   },
+   "systemQuota":{
+      "restrictions":[
+         {
+            "method":"*",
+            "type":"throttle",
+            "config":{
+               "period":"minutes",
+               "messages":100,
+               "per":30
+            }
+         }
+      ]
+   }
+}
+```
