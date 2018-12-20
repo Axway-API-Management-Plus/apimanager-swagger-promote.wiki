@@ -63,6 +63,14 @@ _Please note:_ As of now only the Default Security-Device is supported. That mea
 
 Learn more about Inbound Security config [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Configure-Inbound-Security)
 
+### Inbound Outbound settings
+This controls how the API-Manager itself should authenticate themselves to the API-Service-Provider. The following is supported today: API-Key, HTTP-Basic, HTTP Digest, Custom-Policy
+Support for OAuth & SSL will be added soon.
+
+_Please note:_ As of now only the Default Authentication-Device is supported. That means, you cannot combine multiple Authentictation devices and link it to the API.
+
+Learn more about API-Outbound Security config [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Configure-API-Outbound-Authentication)
+
 ### API Outbound Settings
 The settings provided in the Outbound-Profiles reflects what can be done in the API-Manager FE-API Tab: Outbound. This includes which polices to use or what kind of authentication to be used for the downstream server.
 
