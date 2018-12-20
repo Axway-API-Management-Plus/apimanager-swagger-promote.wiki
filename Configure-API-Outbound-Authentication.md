@@ -41,7 +41,7 @@ Depending on the type, the following parameters are required:
          "parameters":{
             "apiKey":"4249823490238490",
             "apiKeyField":"KeyId",
-            "httpLocation":"QUERYSTRING_PARAMETER"
+            "httpLocation":"QUERYSTRING_PARAMETER or HEADER"
          },
          "type":"apiKey"
 ```
