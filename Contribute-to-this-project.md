@@ -9,8 +9,16 @@ That basically means:
 4. Tests will be automatically execute by packaging, please make sure, you have configured your Test-API-Manager
 5. If you believe it makes sense to include your changes in the project, please create a Pull-Request.
 
+### How the program works internally
+Before adding major changes, please make sure you have read and understood the following chapter as it describes the internal principles of the program. Your changes must well integrate into this concept otherwise you a potential Pull-Request from you cannot be merged into the Main-Project.
+
+The main concept is to compare the __desired__ with the __actual__ state of the API and only perform changes that are required.
+
+![Main Classes overview]( https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/src/lib/documentation/MainClasses-Diagram.png )
+
+
 ### Running tests
-To create an reliable and sustainable project I'm using a complete end to end integration-tests right from beginning. With that End-2-End-Tests the API-Developer UX is exactly simulated, by importing a Swagger+Contract into API-Manager, validating the exposed API, then maybe do some small changes, re-importing it again and validate the exposed API has been updated.
+To create an reliable and sustainable project the project is using complete End-2-End integration-tests right from beginning. With these End-2-End-Tests the API-Developer Development-Process is simulated, by importing a Swagger+Contract into API-Manager, validating the exposed API, then maybe do some small changes, re-importing it again and validate the exposed API has been updated.
 
 For testing I'm using the Citrus-Framework and tests are executed after each build on Travis CI, where an API-Manager container is started, handling all Imports, Updates, etc. These tests are currently performed by an API-Manager 7.6.2 SP1.
 
