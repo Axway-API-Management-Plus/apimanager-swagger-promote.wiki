@@ -18,7 +18,7 @@ It helps to improve the API-Developer User-Experience, as it simplifies it's wor
 10. Once committed, a dedicated CI/CD workflow can promote it to the Upstream environments (e.g. with special permissions)
 
 ### API-Design-Phase
-When an API is initially created/designed for the first time, it is common to have frequent changes to the API, until the API satisfies all needs from different personas. In that phase, API-Designers/API-Developers might have the need to Publish an API, right from the Designer into the API-Management platform without the need to leverage a CI/CD-Pipeline already. Just push, what you have to get feedback or test the API you designed.
+When an API is initially created/designed for the first time, it is common to have frequent changes to the API, until the API satisfies all needs from different personas. In that phase, API-Designers/API-Developers might have the need to Publish an API, right from the Designer into the API-Management platform without the need to leverage a CI/CD-Pipeline already. Just push, what you have to get feedback or test the API you designed.  
 This becomes possible with our API-Design partner Stoplight. [Learn more.](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Stoplight-Integration)
 
 ### More information
