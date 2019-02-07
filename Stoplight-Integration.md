@@ -15,7 +15,7 @@ With that, the user can repeat the Publishing process over and over again.
 
 The integration will basically looks like this and provides the user and seamless and easy to use integration to the API-Management solution plus the option to select which API-Methods should be published.  
 
-A first version should become available end of Q1/2019.  
+A first version should become available end of Q1/2019. See it live for the first time at the [Axway Imagine Summit](https://www.imaginesummits.com/europe).  
 
 ![Stoplight Studio - Publish to Axway -1]( https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/src/lib/images/Stoplight-Studio-Axway-Integration-1.png )
 
