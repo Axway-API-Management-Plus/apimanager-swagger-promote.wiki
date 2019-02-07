@@ -13,9 +13,11 @@ Stoplight is the selected partner for Axway in the API-Design-Phase. [Learn more
 To simplify the API-Development life cycle even more, it has been decided, that Stoplight integrates Swagger-Promote into the Stoplight API-Design Studio allowing API-Developers / API-Designers to publish an API right in the design phase for instance to an API-Management development environment, without the need using a CI/CD pipeline deployment for each change. 
 With that, the user can repeat the Publishing process over and over again. 
 
-The integration will basically looks like this:
+The integration will basically looks like this and provides the user and seamless and easy to use integration to the API-Management solution plus the option to select which API-Methods should be published.  
+
+A first version should become available end of Q1/2019.  
+
 ![Stoplight Studio - Publish to Axway -1]( https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/src/lib/images/Stoplight-Studio-Axway-Integration-1.png )
 
 ![Stoplight Studio - Publish to Axway -2]( https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/src/lib/images/Stoplight-Studio-Axway-Integration-2.png )
 
-And provides the user and seamless and easy to use integration to the API-Management solution plus the option to select which API-Methods should be published.
