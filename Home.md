@@ -17,9 +17,13 @@ It helps to improve the API-Developer User-Experience, as it simplifies it's wor
 9. If the API is ready for the upstream environment: API-Developer provides optional staging information (for instance to declare different API-Security in Prod than in Integration)
 10. Once committed, a dedicated CI/CD workflow can promote it to the Upstream environments (e.g. with special permissions)
 
+### API-Design-Phase
+When an API is initially created/designed for the first time, it is common to have frequent changes to the API, until the API satisfies all needs from different personas. In that phase, API-Designers/API-Developers might have the need to Publish an API, right from the Designer into the API-Management platform without the need to leverage already a CI/CD-Pipeline.
+This becomes possible with our API-Design partner Stoplight. Learn more
+
 ### More information
 
-The following documentation (is still under construction) will help you to understand how to effectively use this project. 
+The following documentation will help you to understand how to effectively use this project. 
 
 [General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/General-Information) - How to get started
 
