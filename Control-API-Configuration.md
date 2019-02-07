@@ -1,5 +1,5 @@
-The API-Contract, together with the provided Swagger-File creates the complete API-Definition needed by the API-Manager registry. 
-The API-Contract basically contains everything the the Swagger-Definition isn't designed for, like the Custom-Properties to use, or which Routing-Policy should be used by the API-Manager at runtime. 
+The API-Configuration, together with the provided Swagger-File creates the complete API-Definition needed by the API-Manager registry. 
+The API-Configuration basically contains everything the the Swagger-Definition isn't designed for, like the Custom-Properties to use, or which Routing-Policy should be used by the API-Manager at runtime. 
 
 The API-Contract is a JSON-Formatted file which can contains only the needed settings for the API-Manager. This is the most minimal supported version:
 ```json
