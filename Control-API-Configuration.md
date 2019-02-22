@@ -73,7 +73,7 @@ _Please note:_ As of now only the Default Authentication-Device is supported. Th
 
 Learn more about API-Outbound Security config [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Configure-API-Outbound-Authentication)
 
-### API Outbound Settings
+### API Outbound Settings / Custom-Policies
 The settings provided in the Outbound-Profiles reflects what can be done in the API-Manager FE-API Tab: Outbound. This includes which polices to use or what kind of authentication to be used for the downstream server.
 
 ```json
