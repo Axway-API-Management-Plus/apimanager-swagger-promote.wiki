@@ -27,8 +27,7 @@ This can be extended about additional API-Configuration settings as explained on
 **descriptionManual** - When type: manual, the provided API Markdown description  
 **descriptionUrl** - When type: url, points to the URL containing the API-Description  
 **descriptionMarkdown** - When type: markdown, must start with a ${env.PROPERTY} resolving to a location on HDD  
-**vhost** - The V-Host this API should be exposed when Published  
-**vhost** - The V-Host this API should be exposed when Published  
+**vhost** - The V-Host this API should be exposed when Published  (works only on a published API)
 **backendBasepath** -  Overwrite the hostname + port provided in the Swagger-File.
 
 Please see the sample: samples/complete-config.json for further reference.
