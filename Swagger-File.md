@@ -1,4 +1,4 @@
-Of course the API-Swagger-Definition is key for the state of the API and changes to it must be handled like any other API-Property defined "manually" in the API-Contract.
+Of course the API-Swagger-Definition is key for the state of the API and changes to it must be handled like any other API-Property defined "manually" in the API-Configuration.
 
 That means, when the __desired__ API-Swagger definition is changed, it must be recognized as a change and replicated into the API-Manager. The program is doing exactly this for you.
 
