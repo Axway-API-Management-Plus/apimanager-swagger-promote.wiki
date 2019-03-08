@@ -28,4 +28,4 @@ You may run one of the samples
 scripts/run-swagger-import.sh -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme
 ```
 
-The core concept is to control the API configuration, such as security, the image to be used, etc. inside API-Manager with the provided API-Config in JSON. Learn more about this [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Config).
+The core concept is to control the API configuration, such as security, the image to be used, etc. inside API-Manager with the provided API-Config in JSON. Learn more about this [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Configuration).
