@@ -1,7 +1,7 @@
 The API-Configuration, together with the provided Swagger-File creates the complete API-Definition needed by the API-Manager registry. 
 The API-Configuration basically contains everything the the Swagger-Definition isn't designed for, like the Custom-Properties to use, or which Routing-Policy should be used by the API-Manager at runtime. 
 
-The API-Contract is a JSON-Formatted file which can contains only the needed settings for the API-Manager. This is the most minimal supported version:
+The API-Config is a JSON-Formatted file which can contains only the needed settings for the API-Manager. This is the most minimal supported version:
 ```json
 {
     "name": "Minimal API",
@@ -89,7 +89,7 @@ The settings provided in the Outbound-Profiles reflects what can be done in the 
 The program validates, that the Policies configured here are configured in API-Manager, if not an error is returned.
 
 ### Certificates Settings
-To import certificates used for Inbound- and Outbound-Communication please add the following to your API-Contract at the Root-Level:
+To import certificates used for Inbound- and Outbound-Communication please add the following to your API-Config at the Root-Level:
 ```json
 "caCerts":[
    {
