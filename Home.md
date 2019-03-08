@@ -27,7 +27,7 @@ The following documentation will help you to understand how to effectively use t
 
 [General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/General-Information) - How to get started
 
-[Control API-Contract](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration 
+[Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration file
 
 [Swagger File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Swagger-File) - Some details how the Swagger-File is handled
 
