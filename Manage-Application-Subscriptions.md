@@ -1,0 +1,33 @@
+Quite often, it might be the case, that an API-Developer already has one or more Test-Applications, maybe including already configured API-Keys, Client-IDs, etc. and he is using this, in his local test-client, such as Postman, Curl, whatever.  
+To better support this use-case and avoid a user to create an Application-Subscription manually, he can now control Application-Subscriptions from within the API-Configuration file.  
+
+Example:
+```json
+{
+   "name":"API with some Apps",
+   "path":"/api/with/some/apps",
+   "state":"published",
+   "version":"1.0.0",
+   "organization":"API Development",
+   "applications":[
+      { "name":"Client App 1" },
+      { "name":"Client App 2" },
+      { "apiKey":"App with API-Key XYZ" },
+      { "extClientId":"App with external ClientID 123" },
+      { "oauthClientId":"App with internal ClientID 123" }  
+   ]
+}
+```
+As shown, the subscription to an API can be created based on the:
+- App-Name
+- one of the API-Keys of an application
+- one of the OAuth-Client-Ids of an application
+- one of the External-Client-Ids of an application
+
+Please note the following:
+If an application can't be found based on the criteria, the tool will log a Warning-Message, continue and end without an error.  
+If an application is belonging to an organization, not having access to this API a Warning-Message is logged, the Application-Subscription is ignored and the tool will end without an error.
+
+When changing the name of an application or removing an API-Key/Client-ID/Ext-Client from the API-Manager Configuration, please keep it in sync with the API-Config-File. If not, an additional re-deployment would not be able to find this Application anymore, considers this as a difference between Desired & Actual and therefore removes the subscription. This will be logged as a Warning.
+
+In some situations, e.g. deployment to production-environment, it might be desired to ignore configured Client-Applications. You can do that, with the optional parameter: -ia true (see usage for more information)
