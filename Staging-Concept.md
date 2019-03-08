@@ -6,7 +6,7 @@ The program is using overrides to apply different settings per stage to avoid, t
 By using the option -s (stage) and the stage-id you inject the stage config.
 An example would be:  
 ```scripts/run-swagger-import.sh -s prod -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme```   
-With that, the program is looking for an Production-API-Contract override placed side by side to the main API-Config. That means you need to have the following files in your directory:
+With that, the program is looking for an Production-API-Config override-file placed side by side to the main API-Config. That means you need to have the following files in your directory:
 petstore.json
 minimal-config.json
 minimal-config.**prod**.json
