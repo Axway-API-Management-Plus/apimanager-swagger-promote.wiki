@@ -15,10 +15,10 @@ Usage:
 - call the script: scripts/run-swagger-import.sh to print the usage
 
 ```
-usage: Swagger-Import -a <./swagger.xyz.json> -c <./api_contract.json> [-f <true/false>] -h <api-host> -p <changeme> [-s <preprod>] -u
+usage: Swagger-Import -a <./swagger.xyz.json> -c <./api_config.json> [-f <true/false>] -h <api-host> -p <changeme> [-s <preprod>] -u
        <apiadmin>
  -a,--swagger <./swagger.xyz.json>     The Swagger-API Definition (JSON-Formated) in local-filesystem
- -c,--contract <./api_contract.json>   This is the JSON-Formatted API-Contract containing information how to expose the API
+ -c,--config <./api_config.json>   This is the JSON-Formatted API-Config containing information how to expose the API
  -f,--force <true/false>               Force breaking changes to be imported potentially update existing APIs
  -h,--host <api-host>                  The API-Manager hostname the API should be imported
  -p,--password <changeme>              Password used to authenticate
@@ -28,4 +28,4 @@ You may run one of the samples
 scripts/run-swagger-import.sh -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme
 ```
 
-The core concept is to control the API configuration, such as security, the image to be used, etc. inside API-Manager with the provided API-Contract in JSON. Learn more about this [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Contract).
+The core concept is to control the API configuration, such as security, the image to be used, etc. inside API-Manager with the provided API-Config in JSON. Learn more about this [here](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Config).
