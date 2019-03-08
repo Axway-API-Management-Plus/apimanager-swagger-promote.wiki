@@ -1,5 +1,5 @@
-With version 1.3 of the tool, it is possible to control as part of the API-Configuration which organizations will have access to the API. This is very handy, when creating a new API and automatically make it available to a desired set or even ALL organizations without the need to step into the API-Manager. 
-In combination with the Application-Subscription management capability, an API-Developer can configure and immediately test his API, without ever touching the API-Manager UI or REST-API. 
+Starting from version 1.3 of the tool, it is possible to control as part of the API-Configuration which organizations will have access to the API. This is very handy, when creating a new API and automatically make it available to a desired set or even ALL organizations without the need to step into the API-Manager. 
+In combination with the Application-Subscription [(Learn more)](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Manage-Application-Subscriptions) management capability, an API-Developer can configure and immediately test his API, without ever touching the API-Manager UI or REST-API. 
 
 To configure organizations extend the API-Configuration as following:
 ```json
