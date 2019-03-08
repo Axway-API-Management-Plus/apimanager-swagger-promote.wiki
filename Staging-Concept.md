@@ -2,7 +2,7 @@ Normally customers do have multiple stages or environments, which may have diffe
 As the Swagger-Definition & API-Config becomes the single source of truth, it must be the truth for all stages/environments and some environments need different settings. For instance stronger security rules in Production vs. Pre-Production or other Custom-Policies in the Cloud vs. On-Premise.
 
 ### Apply staging
-The program is using overrides to apply different settings per stage to avoid, that the API-Developer needs to maintain multiple files with the same content. The idea is just to provide the "Delta" API-Config for the stage.  
+The program is using overrides to apply different settings per stage to avoid, that the API-Developer needs to maintain multiple files with almost the same content. The idea is just to provide the "Delta" API-Config for the stage.  
 By using the option -s (stage) and the stage-id you inject the stage config.
 An example would be:  
 ```scripts/run-swagger-import.sh -s prod -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme```   
