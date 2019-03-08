@@ -30,7 +30,7 @@ This can be extended about additional API-Configuration settings as explained on
 **vhost** - The V-Host this API should be exposed when Published  (works only on a published API)
 **backendBasepath** -  Overwrite the hostname + port provided in the Swagger-File.
 
-Please see the sample: samples/complete-config.json for further reference.
+It is highly recommended to review the Example-Configuration files stored in samples folder for further reference.
 
 ### Tags
 The tags are provided at the root level of the API-Definition. 
