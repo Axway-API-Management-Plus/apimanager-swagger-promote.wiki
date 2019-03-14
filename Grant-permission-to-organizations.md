@@ -31,6 +31,6 @@ If you want to grant access to your API to all organizations, configure it like 
 ```
 Please note the following: 
 - if you change it back from ALL to maybe 2 Orgs only, the tool will revoke access to all other organizations (this includes existing application-subscriptions) 
-- if new organizations has been added, since the last deployment, the tool will realize this and grant access to new organizations  
+- if new organizations has been added to the API-Manager, since the last API deployment, the tool will realize this delta and grant access to the newly added organizations  
 
 In some situations, e.g. deployment to production-environment, it might be desired to ignore configured Client-Organizations. You can do that, with the optional parameter: -io true (see usage for more information)
