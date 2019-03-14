@@ -120,3 +120,31 @@ Explained fields:
 **"takeFrom"** - Can be HEADER or QUERY  
 **"tokenStore"** - Please provide the name of your token-information policy
 **"subjectSelector"** - Only used, when use-client-registry is turned of.
+
+### Invoke policy
+If you want to use your own custom-policy to authenticate the consuming application use the following instruction:
+```json
+   "securityProfiles":[
+      {
+         "name":"_default",
+         "isDefault":true,
+         "devices":[
+            {
+               "type":"authPolicy",
+               "name":"Invoke Policy",
+               "order":1,
+               "properties":{
+                  "authenticationPolicy":"Custom authentication policy",
+                  "useClientRegistry":true,
+                  "subjectSelector":"authentication.subject.id",
+                  "descriptionType":"original",
+                  "descriptionUrl":"",
+                  "descriptionMarkdown":"",
+                  "description":""
+               }
+            }
+         ]
+      }
+   ]
+```
+If the given Custom-Policy isn't configured in the API-Manager before, you will get an error. I haven't tested, if the internal description-flags will have any impact.
