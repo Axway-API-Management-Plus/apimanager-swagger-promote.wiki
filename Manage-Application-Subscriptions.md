@@ -24,11 +24,15 @@ As shown, the subscription to an API can be created based on the:
 - one of the OAuth-Client-Ids of an application
 - one of the External-Client-Ids of an application
 
-Very important notes:  
-Using the application-subscription feature, leads to the fact, that all applications not configured for an API will be removed from the API during deployment. This is relevant if additional applications are added for instance via the API-Portal.  
+Very important notes:
+The handling of configured applications can be controlled with the parameter: clientAppsMode which can have one of the following values:  
+- ignore: All of the configured client-applications are ignored
+- replace: Potentially existing application-subscriptions will be replaced by the ones configured in the API-Config file. Using this mode lead to the fact, that all applications not configured for an API will be removed from the API during deployment. This is relevant if additional applications are added for instance via the API-Portal.  
+- add: Existing application-subscriptions will stay untouched and only apps configured in the file will be added.
+
+More to note:  
 If an application can't be found based on the configured criteria, the tool will log a Warning-Message, continue and end without an error.  
-If an application is belonging to an organization, not having access to this API a Warning-Message is logged, the Application-Subscription is ignored and the tool will end without an error.  Please make sure, your configured applications belong to an organization having access to this API. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Grant-permission-to-organizations) how to do that.
+If an application is belonging to an organization, not having access to this API a Warning-Message is logged, the Application-Subscription is ignored and the tool will end without an error.  
+Please make sure, your configured applications belong to an organization having access to this API. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Grant-permission-to-organizations) how to do that.
 
 When changing the name of an application or removing an API-Key/Client-ID/Ext-Client from the API-Manager Configuration, please keep it in sync with the API-Config-File. If not, an additional re-deployment would not be able to find this Application anymore, considers this as a difference between Desired & Actual and therefore removes the subscription. This will be logged as a Warning.
-
-In some situations, e.g. deployment to production-environment, it might be desired to ignore configured Client-Applications. You can do that, with the optional parameter: -ia true (see usage for more information)
