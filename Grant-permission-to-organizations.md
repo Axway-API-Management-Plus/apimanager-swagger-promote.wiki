@@ -38,5 +38,5 @@ This mode will replace, which means remove, eventually existing additional grant
 Existing grants to organizations will stay untouched and only additional organizations configured in the file will be added.
 
 Please note the following: 
-- if you change it back from ALL to maybe 2 Orgs only, the tool will revoke access to all other organizations (this includes existing application-subscriptions) 
+- if you change it back from ALL to maybe 2 Orgs only, the tool will revoke access to all other organizations 
 - if new organizations has been added to the API-Manager, since the last API deployment, the tool will realize this delta and grant access to the newly added organizations  
