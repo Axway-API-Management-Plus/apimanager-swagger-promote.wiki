@@ -29,8 +29,14 @@ If you want to grant access to your API to all organizations, configure it like 
    ]
 }
 ```
+The handling of configured organizations can be controlled with the parameter: clientOrgsMode which can have one of the following values:  
+- **ignore:**  
+All of the configured client-organizations are ignored
+- **replace:**  
+This mode will replace, which means remove, eventually existing additional grants to organizations and replace it completely with the organizations configured in the config-file.  
+- **add:**  
+Existing grants to organizations will stay untouched and only additional organizations configured in the file will be added.
+
 Please note the following: 
 - if you change it back from ALL to maybe 2 Orgs only, the tool will revoke access to all other organizations (this includes existing application-subscriptions) 
 - if new organizations has been added to the API-Manager, since the last API deployment, the tool will realize this delta and grant access to the newly added organizations  
-
-In some situations, e.g. deployment to production-environment, it might be desired to ignore configured Client-Organizations. You can do that, with the optional parameter: -io true (see usage for more information)
