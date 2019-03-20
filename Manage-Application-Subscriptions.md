@@ -26,9 +26,12 @@ As shown, the subscription to an API can be created based on the:
 
 Very important notes:
 The handling of configured applications can be controlled with the parameter: clientAppsMode which can have one of the following values:  
-- ignore: All of the configured client-applications are ignored
-- replace: Potentially existing application-subscriptions will be replaced by the ones configured in the API-Config file. Using this mode lead to the fact, that all applications not configured for an API will be removed from the API during deployment. This is relevant if additional applications are added for instance via the API-Portal.  
-- add: Existing application-subscriptions will stay untouched and only apps configured in the file will be added.
+- **ignore:**  
+All of the configured client-applications are ignored
+- **replace:**  
+Potentially existing application-subscriptions will be replaced by the ones configured in the API-Config file. Using this mode lead to the fact, that all applications not configured for an API will be removed from the API during deployment. This is relevant if additional applications are added for instance via the API-Portal.  
+- **add:**  
+Existing application-subscriptions will stay untouched and only apps configured in the file will be added.
 
 More to note:  
 If an application can't be found based on the configured criteria, the tool will log a Warning-Message, continue and end without an error.  
