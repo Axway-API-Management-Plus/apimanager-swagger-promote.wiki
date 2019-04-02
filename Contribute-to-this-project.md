@@ -5,7 +5,7 @@ https://guides.github.com/introduction/flow/
 That basically means:
 1. Fork the project to create your own copy on GitHub
 2. Create a Feature- or Bugfix-Branch on your Fork
-   - this allows you to create smaller Pull-Requests, which makes it easier to merge them into the main code
+   - this allows you to **create smaller Pull-Requests**, which makes it **easier to merge** them into the main code
 2. Make changes, as you want in your branch
    - for major changes, please add appropriate integration tests
    - If you want to build your own package call `mvn package`
