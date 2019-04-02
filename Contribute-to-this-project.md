@@ -6,7 +6,10 @@ That basically means:
 1. Fork the project to create your own copy on GitHub
 2. Create a Feature- or Bugfix-Branch on your Fork
    - this allows you to **create smaller Pull-Requests**, which makes it **easier to merge** them into the main code
-2. Make changes, as you want in your branch
+3. Create an issue related to your changes
+   - if you add a certain feature, bugfix, etc. which is not yet tracked, please create an issue for it
+   - this helps to reference these changes
+3. Make changes, as you want in your branch
    - for major changes, please add appropriate integration tests
    - If you want to build your own package call `mvn package`
    - If you want to build, but skip the tests call `mvn package -DskipTests=true`
