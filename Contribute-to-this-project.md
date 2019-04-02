@@ -4,10 +4,20 @@ https://guides.github.com/introduction/flow/
 
 That basically means:
 1. Fork the project to create your own copy on GitHub
-2. Make changes, as you want
-3. Build your own package with `mvn package`
+2. Create a Feature- or Bugfix-Branch on your Fork
+   - this allows you to create smaller Pull-Requests, which makes it easier to merge them into the main code
+2. Make changes, as you want in your branch
+   - for major changes, please add appropriate integration tests
+   - If you want to build your own package call `mvn package`
+   - If you want to build, but skip the tests call `mvn package -DskipTests=true`
+   - If you want to run a specific test, call `mvn clean verify -Dit.test=<nameOfYourTest>`
 4. Tests will be automatically execute by packaging, please make sure, you have configured your Test-API-Manager
-5. If you believe it makes sense to include your changes in the project, please create a Pull-Request.
+   - see citrus-global-variables.properties
+5. If you believe it makes sense to include your changes in the project, please create a Pull-Request based on your branch.
+   - create a Pull-Request from your Branch into the Develop branch
+   - with that, all integration tests are execute automatically to make sure, no breaking changes are introduced with your change
+        - you may check this yourself as it shown in your Pull-Request
+   - finally an Administrator will verify the changes, provide feedback or merge the changes into the main project
 
 ### How the program works internally
 Before adding major changes, please make sure you have read and understood the following chapter as it describes the internal principles of the program. Your changes must well integrate into this concept otherwise you a potential Pull-Request from you cannot be merged into the Main-Project.
