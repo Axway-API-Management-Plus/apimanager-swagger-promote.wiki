@@ -6,10 +6,15 @@ The program is using overrides to apply different settings per stage to avoid, t
 By using the option -s (stage) and the stage-id you inject the stage config.
 An example would be:  
 ```scripts/run-swagger-import.sh -s prod -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme```   
-With that, the program is looking for an Production-API-Config override-file placed side by side to the main API-Config. That means you need to have the following files in your directory:
+With that, the program is looking for an Production-API-Config override-file placed side by side to the main API-Config. That means you need to have the following files in your directory:  
 petstore.json
-minimal-config.json
-minimal-config.**prod**.json
+minimal-config.json  
+minimal-config.**prod**.json  
+
+
+### Environment settings
+Additionally, also environment-specific parameters (such as the host, the users, handling of client apps, etc.) might be different from stage to stage. For instance, it might be desired to ignore Client-App-Handling in the production stage, but have it enabled for easier tests in all Pre-Production stages. Also, this is supported by providing so called: Environment-Properties.   
+[Learn more on this page how this works](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Environment-property-files)
 
 ### What is NOT possible / Limitations
 You can basically override in your stage-file everything you can define in the main-contract.   
