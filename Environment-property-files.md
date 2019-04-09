@@ -1,6 +1,6 @@
 Until version 1.5.0 it was required to provide all needed parameters as Command-Line parameters like this:  
 ```
-run-swagger-import.bat -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme
+run-swagger-import.bat -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme -clientAppsMode ignore -ignoreQuotas true
 ```
 Starting from version 1.5.0 it is possible to declare common information, like username, password, host, etc. in a properties file located in the new conf folder. These property-files can take in all parameters that are used & known before as command-line options. Of course, Command-Line-Options are still supported.  
 
