@@ -8,6 +8,7 @@ The API-Config is a JSON-Formatted file which can contains only the needed setti
     "path": "/minimal/api/v1",
     "state": "unpublished",
     "version": "1.0.0",
+    "apiDefinition": "samples/petstore.json",
     "organization": "API Development"
 }
 ```
@@ -22,6 +23,7 @@ This can be extended about additional API-Configuration settings as explained on
 **summary** - The API-Summary line  
 **image** - Provide the name of the image. The file must be stored either in the same directory as the Swagger or relative to it.  
 **version** - Is no key information. Can be changed and will be set even to an existing API found based on the path  
+**apiDefinition** - As an alternative to parameter -a define the Swagger/WSDL in the configuration file
 **organization** - The organization this API should belong to  
 **descriptionType** - What kind of description to be used: original, manual, url or markdown  
 **descriptionManual** - When type: manual, the provided API Markdown description  
