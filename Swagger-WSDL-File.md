@@ -13,8 +13,8 @@ You have three options to provide the Swagger-File to the tool:
 **1. Local filesystem**  
 Provide a relative or absolute path to the Swagger-File. This path must be relative to you current directory.     
 Examples:  
-`-s sample/petstore.json`  
-`-s /home/git/any/path/myswagger.json`  
+`-a sample/petstore.json`  
+`-a /home/git/any/path/myswagger.json`  
 
 **2. Remote URL reference by file**  
 In cases you want reference a Remote-Swagger file, but still requiring to version-control this information, create a file such as:  
@@ -26,7 +26,7 @@ It is important to know, that the tool running on a CI/CD-Slave must have access
 **3. Remote URL interactively provided**  
 In cases where you want to execute the tool interactively and just simply using a URL, you can provide it in the same format to the -s parameter.  
 Example:  
-`-s [myuser/mypasswd@]https://any.host.com/path/to/swagger.json`  
+`-a [myuser/mypasswd@]https://any.host.com/path/to/swagger.json`  
 
 The API-Definition can be either provided as parameter "-a" or directly in the API-Configuration file as shown in this example:   
 ```json
