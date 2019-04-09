@@ -1,16 +1,16 @@
-Until version 1.5.0 it was required to provide all needed parameters as Command-Line parameters like this:  
+Until version 1.5.0 it was required to provide all parameters as Command-Line parameters like this:  
 ```
 run-swagger-import.bat -a samples/petstore.json -c samples/minimal-config.json -h localhost -u apiadmin -p changeme -clientAppsMode ignore -ignoreQuotas true
 ```
-Starting from version 1.5.0 it is possible to declare common information, like username, password, host, etc. in a properties file located in the new conf folder. These property-files can take in all parameters that are used & known before as command-line options. Of course, Command-Line-Options are still supported.  
+Starting from version 1.5.0 it is possible to declare common information, like username, password, host, etc. in a properties file located in the new `conf` folder. These property-files can take in all parameters that are used & known before as command-line options. Of course, Command-Line-Options are still supported.  
 
-Also the Environment-Properties do support the staging concept as explained. Given the following example:  
+Also the Environment-Properties do support the staging concept as explained below. Take the following example:  
 ```
 run-swagger-import.bat -c samples/minimal-config-api-definition.json -s prod
 ``` 
-With this instruction, the API-Configuration & API-Definition is loaded from the config-file and the tool will lookup required parameters based on the stage **prod** in the following sequence:
+With this instruction, the API-Configuration & API-Definition is loaded from the config-file and the tool will lookup required parameters based on the stage **prod** in the following sequence:  
 1. conf/env.properties --> Most generic parameters for all stages  
-2. conf/env.prod.properties --> Specific parameters for the production environment (may override generic)  
+2. conf/env.prod.properties --> Specific parameters for the production environment (may override generic ones)  
 3. Command-Line parameters --> Given command line parameters override property files  
 
 Future plan, is maybe to use these property files even for enforcement of certain things, like the right security or tags on a given stage. Or use it to auto-inject some default stuff which are valid for all APIs on a stage.
