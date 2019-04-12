@@ -25,14 +25,14 @@ This becomes possible with our API-Design partner Stoplight. [Learn more.](https
 
 The following documentation will help you to understand how to effectively use this project. 
 
-[1. General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-General-Information) - How to get started
+[General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-General-Information) - How to get started
 
-[2. Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration file
+[Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration file
 
-[3. Swagger or WSDL File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/3.-Swagger--or-WSDL-File) - Some details how the API-Definition as Swagger- or WSDL-File is handled
+[Swagger or WSDL File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/3.-Swagger--or-WSDL-File) - Some details how the API-Definition as Swagger- or WSDL-File is handled
 
-[4. Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/4.-Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
+[Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/4.-Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
-[5. Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/5.-Environment-property-files) - Make use of Environment-Files to control configuration of different stages/environments.
+[Control environments](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/5.-Environment-property-files) - Make use of Environment-Files to control configuration of different stages/environments.
 
-[7. Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
+[Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
