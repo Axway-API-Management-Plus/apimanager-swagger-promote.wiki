@@ -33,6 +33,6 @@ The following documentation will help you to understand how to effectively use t
 
 [4. Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/4.-Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
-[Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests) - Validate the tool is compatible with your API-Manager version
+[5. Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/5.-Environment-property-files) - Make use of Environment-Files to control configuration of different stages/environments.
 
-[Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
+[7. Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
