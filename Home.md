@@ -25,14 +25,14 @@ This becomes possible with our API-Design partner Stoplight. [Learn more.](https
 
 The following documentation will help you to understand how to effectively use this project. 
 
-[General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/General-Information) - How to get started
+[1. General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-General-Information) - How to get started
 
-[Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration file
+[2. Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration file
 
-[Swagger File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Swagger-File) - Some details how the Swagger-File is handled
+[3. Swagger or WSDL File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/3.-Swagger--or-WSDL-File) - Some details how the API-Definition as Swagger- or WSDL-File is handled
 
-[Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
+[4. Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/4.-Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
 [Running tests](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/Running-Tests) - Validate the tool is compatible with your API-Manager version
 
-[Learn more what else is planned](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/What-else-is-planned%3F) in this project in the near future.
+[Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
