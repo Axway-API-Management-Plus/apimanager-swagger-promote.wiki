@@ -39,4 +39,4 @@ The following documentation will help you to understand how to effectively use t
 
 [Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
 
-[Generate reports of your API-Manager registry](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/8.-API-Manager-Report-tool) For instance understand which Custom-Policies are used by which APIs.
+[Generate reports of your API-Manager registry](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/8.-API-Manager-Report-tool) - For instance understand which Custom-Policies are used by which APIs.
