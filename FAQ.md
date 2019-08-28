@@ -36,3 +36,8 @@ With Swagger Promote your CI/CD pipeline starts with the API (the Swagger-File +
 
 ### Can I used it on Windows & Linux?
 Yes, as long as the Operating-System provides a Java-Runtime (JAVA_HOME set) Swagger-Promote can be used. And of course, the host must have access to the API-Manager.
+
+### How to do swagger promote for multiple APIs?
+Swagger-Promote as the core component is **not** supposed to handle multiple APIs in one execution.
+
+If you need to process multiple APIs, I recommend to write your own wrapper (e.g. Shell-Script), which may iterate over a directory/list/etc. and calls Swagger-Promote for each API individually.
