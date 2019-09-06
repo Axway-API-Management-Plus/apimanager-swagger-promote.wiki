@@ -27,7 +27,7 @@ This becomes possible with our API-Design partner Stoplight. [Learn more.](https
 
 The following documentation will help you to understand how to effectively use this project. 
 
-[General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-General-Information) - How to get started
+[How to get started](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-How-to-get-started) - Learn where to get Swagger-Promote and how to use it
 
 [Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-API-Configuration) - How to setup the API in API-Manager with the API-Configuration file
 
