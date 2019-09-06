@@ -29,7 +29,7 @@ The following documentation will help you to understand how to effectively use t
 
 [General-Information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-General-Information) - How to get started
 
-[Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-Control-API-Configuration) - How to control the API in API-Manager with the API-Configuration file
+[Control API-Configuration](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-API-Configuration) - How to setup the API in API-Manager with the API-Configuration file
 
 [Swagger or WSDL File](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/3.-Swagger--or-WSDL-File) - Some details how the API-Definition as Swagger- or WSDL-File is handled
 
