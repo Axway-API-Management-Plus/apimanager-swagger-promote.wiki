@@ -43,7 +43,7 @@ Swagger-Promote as the core component is **not** supposed to handle multiple API
 If you need to process multiple APIs, I recommend to write your own wrapper (e.g. Shell-Script), which may iterate over a directory/list/etc. and calls Swagger-Promote for each API individually.
 
 ### Can I download the API-Definition from a Mutual-SSL protected URL?
-Yes, since version 1.6.3 this is possible. You need to provide the following details when calling Swagger-Promote:
+Yes, since version 1.6.3 this is possible. You need to provide the following details when calling Swagger-Promote:  
 `
 -Djavax.net.ssl.keyStore=</path/to/keystore.jks>
 -Djavax.net.ssl.keyStorePassword=
