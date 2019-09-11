@@ -44,8 +44,8 @@ If you need to process multiple APIs, I recommend to write your own wrapper (e.g
 
 ### Can I download the API-Definition from a Mutual-SSL protected URL?
 Yes, since version 1.6.3 this is possible. You need to provide the following details when calling Swagger-Promote:  
-`
+```
 -Djavax.net.ssl.keyStore=</path/to/keystore.jks>  
 -Djavax.net.ssl.keyStorePassword=  
 -Djavax.net.ssl.keyStoreType=  
-`
+```
