@@ -34,7 +34,7 @@ There are many reasons why it's better to start with the Swagger-File:
 In one sentence I would say:
 With Swagger Promote your CI/CD pipeline starts with the API (the Swagger-File + Config) itself and it can be registered directly & repeatable into the API-Management platform. This streamlines the API-Lifecycle dramatically.
 
-### Can I used it on Windows & Linux?
+### Can I use it on Windows & Linux?
 Yes, as long as the Operating-System provides a Java-Runtime (JAVA_HOME set) Swagger-Promote can be used. And of course, the host must have access to the API-Manager.
 
 ### How to do swagger promote for multiple APIs?
