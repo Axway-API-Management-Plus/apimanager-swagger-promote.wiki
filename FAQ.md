@@ -49,3 +49,13 @@ Yes, since version 1.6.3 this is possible. You need to provide the following det
 -Djavax.net.ssl.keyStorePassword=  
 -Djavax.net.ssl.keyStoreType=  
 ```
+
+### Error creating API-Proxy
+When trying to register an API in API-Manager you may get the following error:  
+`Response: 'HTTP/1.1 500 Internal Server Error'`  
+Following with the error message:  
+`Error creating API-Proxy. Unexpected response from API-Manager....`  
+Most of the time this error is caused by the API-Manager when trying to import an API having an HTTPS downstream server. During registration the API-Manager tries to download the required certificates from the downstream server, hence the API-Manager needs to reach HTTPS-Host at registration time.  
+If the HTTPS-Host, given in the Swagger-File, can't be reached you get that error. For instance, the Swagger-File contains any Development-System not reachable from the production environment.    
+To workaround this problem do the following:
+Use the configuration option: `backendBasepath` to define a valid host, that is reachable from that environment. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-API-Configuration#parameter-backendbasepath)  
