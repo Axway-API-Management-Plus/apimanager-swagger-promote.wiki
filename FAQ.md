@@ -56,6 +56,15 @@ When trying to register an API in API-Manager you may get the following error:
 Following with the error message:  
 `Error creating API-Proxy. Unexpected response from API-Manager....`  
 Most of the time this error is caused by the API-Manager when trying to import an API having an HTTPS downstream server. During registration the API-Manager tries to download the required certificates from the downstream server, hence the API-Manager needs to reach HTTPS-Host at registration time.  
+**HTTPS-Post is not reachable**  
 If the HTTPS-Host, given in the Swagger-File, can't be reached you get that error. For instance, the Swagger-File contains any Development-System not reachable from the production environment.    
-To workaround this problem do the following:
-Use the configuration option: `backendBasepath` to define a valid host, that is reachable from that environment. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-API-Configuration#parameter-backendbasepath)  
+To workaround this problem do the following:  
+- Use the configuration option: `backendBasepath` to define a valid host, that is reachable from that environment. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-API-Configuration#parameter-backendbasepath)   
+With that, Swagger-Promote will adjust the Swagger-File before importing it into the API-Manager. Hence, the import should work.  
+  
+**When using a proxy for downstream communication**  
+If your API-Management platform requires a proxy-connection to reach HTTPS-Downstream servers do the following:  
+- define a plain downstream server in your Swagger-File (e.g. http://any.host.com). This might be even a non-existing host
+- set the option replaceHostInSwagger to false (to avoid the Swagger-File is adjusted before importing it)
+- set the parameter: `backendBasepath` to the valid HTTPS-Host 
+With that, the API-Manager during import will no longer trying to download the server-certificates, but the correct downstream host is finally configured in the Frontend-API.
