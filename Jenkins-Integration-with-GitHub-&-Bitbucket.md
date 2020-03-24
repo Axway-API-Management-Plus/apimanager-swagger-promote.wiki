@@ -2,7 +2,6 @@ The ultimate goal of Swagger-Promote is to simplify the API-Developer (Service-P
 
 To achieve this goal, it's strongly recommended to integrate Swagger-Promote in a CI/CD pipeline for instance using Jenkins. The following document describes the best practice approach using Jenkins to integrate with Bitbucket or GitHub.  
 
-[General overview]()
 ![Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/jenkins-workflow.png)
 
 ## Requirements 
