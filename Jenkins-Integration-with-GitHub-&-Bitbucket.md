@@ -27,3 +27,34 @@ For instance, when having the following Repositories in Bitbucket, they will be 
 
 The following screenshot shows an overview about three individual projects, that may contain just the API-Definition Swagger-Promote requires or additional source-code for the application/service itself. Of course, each repository must contain the Jenkinsfile.  
 ![Bitbucket and Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/sample-repositories.png)  
+
+## Jenkinsfile
+A very basic Jenkinsfile (this section is wip): 
+```
+pipeline {
+    agent any
+    stages {
+        stage('Deploy to Dev API manager') { // for display purposes
+            when {
+                branch 'master' 
+            }
+            steps {
+                withCredentials([usernamePassword(credentialsId: 'Prod_Api_Manager', passwordVariable: 'apimpwd', usernameVariable: 'apimlogin')]) {
+                    sh "/home/axway/swagger-promote-1.6.5/scripts/api-import.sh -c ${env.WORKSPACE}/minimal-config.json -u ${apimlogin} -p ${apimpwd} -s api-env"
+                }
+            }
+        }
+        
+        stage('Deploy to Prod API manager') { // for display purposes
+            when {
+                branch 'test' 
+            }
+            steps {
+                withCredentials([usernamePassword(credentialsId: 'Dev_Api_Manager', passwordVariable: 'apimpwd', usernameVariable: 'apimlogin')]) {
+                    sh "/home/axway/swagger-promote-1.6.5/scripts/scripts/api-import.sh -c ${env.WORKSPACE}/minimal-config.json -u ${apimlogin} -p ${apimpwd} -s prod"
+                }
+            }
+        }
+    }
+}
+```
