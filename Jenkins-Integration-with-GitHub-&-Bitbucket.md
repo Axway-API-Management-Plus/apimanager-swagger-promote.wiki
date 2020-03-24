@@ -5,9 +5,9 @@ To achieve this goal, it's strongly recommended to integrate Swagger-Promote in 
 ![Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/jenkins-workflow.png)
 
 ## Requirements 
-### API-Developer Teams
+#### API-Developer Teams
 Developers might work in different teams and not everybody should see everything. This is managed by Access-Groups in Bitbucket or GitHub, that can be used to control access permissions for each repository.
-### No Jenkins-Admin
+#### No Jenkins-Admin
 Using the described approach of "Organization folders" no centralized Jenkins Admin-Team is required to create Jobs/Workflows in Jenkins. Once an initial setup has been done by a Jenkins-Administrator, API-Developers can control Jenkins-Job on their own.
 
 ## Jenkinsfiles
