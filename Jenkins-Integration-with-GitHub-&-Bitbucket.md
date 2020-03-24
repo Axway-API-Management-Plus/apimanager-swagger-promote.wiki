@@ -18,6 +18,13 @@ Now, the remaining question is, how to tell Jenkins from where to read the Jenki
 
 ## Organization-Folders
 With organization folder you can auto-discover new projects including the belonging Jenkinsfile that creates the Job or Pipeline.  
-There are available Jenkins-Plugins for [GitHub](https://plugins.jenkins.io/github-branch-source/) and [Bitbucket](https://plugins.jenkins.io/cloudbees-bitbucket-branch-source/).  
-With these plugins you can configure where to scan for new projects and automatically create the jobs configured in each Jenkinsfile:  
-![Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/bitbucket-organization-folder.png)
+There are Jenkins-Plugins available for [GitHub](https://plugins.jenkins.io/github-branch-source/) and [Bitbucket](https://plugins.jenkins.io/cloudbees-bitbucket-branch-source/).  
+Once the plugins have been installed, you can configure where to scan for new projects and automatically create the jobs/pipelines as defined in each Jenkinsfile:  
+  
+![Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/bitbucket-organization-folder.png)  
+
+For instance, when having the following Repositories in Bitbucket, they will be reflected in Jenkins like so fully automatically and each API-Project has it's own Pipeline/Job:  
+![Bitbucket and Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/bitbucket-with-jenkins.png)  
+
+The following screenshot shows an overview about three individual projects, that may contain just the API-Definition Swagger-Promote requires or additional source-code for the application/service itself. Of course, each repository must contain the Jenkinsfile.  
+![Bitbucket and Jenkins Pipeline overview](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/blob/develop/misc/images/sample-repositories.png)  
