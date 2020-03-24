@@ -14,7 +14,7 @@ Optionally you can use [api-export](wiki/1.-How-to-get-started#export-existing-a
 It helps to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
 1. API-Developer generates / creates the API-Swagger-Definition
 2. Additionally he maintains the API-Control to control API-Security, used Tags, Custom-Properties, ...
-3. when he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager
+3. When he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/9.-Jenkins-Integration-with-GitHub-&-Bitbucket) how to setup your pipeline.
 5. API-Developer can go to API-Manager, see his API, can subscribe to it, test it
 6. now he can do changes in the Swagger-File or API-Contract, once checked in, changes are replicated again
 7. existing API-Subscription incl. API-Keys, Credentials, etc. will stay
@@ -39,6 +39,8 @@ The following documentation will help you to understand how to effectively use t
 [Staging-Concept](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/4.-Staging-Concept) - APIs should behave differently between QA & PROD. This is explained here
 
 [Control environments](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/5.-Environment-property-files) - Make use of Environment-Files to control configuration of different stages/environments.
+
+[Integrate with Jenkins](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/9.-Jenkins-Integration-with-GitHub-&-Bitbucket) - Use Jenkins in combination with Bitbucket/GitHub to automate your pipeline.
 
 [Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
 
