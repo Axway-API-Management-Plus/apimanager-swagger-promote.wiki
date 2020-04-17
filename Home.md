@@ -14,7 +14,7 @@ Optionally you can use [api-export](wiki/1.-How-to-get-started#export-existing-a
 It helps to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
 1. API-Developer generates / creates the API-Swagger-Definition
 2. Additionally he maintains the API-Control to control API-Security, used Tags, Custom-Properties, ...
-3. When he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/9.-Jenkins-Integration-with-GitHub-&-Bitbucket) how to setup your pipeline.
+3. When he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager. [Learn more](wiki/9.-Jenkins-Integration-with-GitHub-&-Bitbucket) how to setup your pipeline.
 5. API-Developer can go to API-Manager, see his API, can subscribe to it, test it
 6. now he can do changes in the Swagger-File or API-Contract, once checked in, changes are replicated again
 7. existing API-Subscription incl. API-Keys, Credentials, etc. will stay
