@@ -2,12 +2,18 @@
 
 Swagger-Promote as a API-Manager CLI can either be used by the API-Service provider directly to replicate an API and it also helps to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the ability to declare a "__desired__" API state, which will be replicated into the API-Manager to become the __actual__ API state.
 
-To achieve this the program compares the __desired__- with the __actual__-state and performs all necessary actions, using the API-Manager REST-API, to replicate the desired state into the API-Manager. This includes state-changes, re-publishing or deleting an API, etc.  
+To achieve this the program compares the __desired__- with the __actual__-state and performs all necessary actions, using the API-Manager REST-API, to replicate the desired state into the API-Manager. This includes: 
 
-If something goes wrong, the tool automatically rolls back all changes it made so far to leave the API-Manager instance in a clean state.  
+- API-Lifecycle changes (publishing, deprecating, retirement)
+- API-Configuration, such as Security, Custom-Policies, Tags, c.
+- Application-Management
+- Quota-Management
+- and more
 
 The __desired__ state is declared using a [configuration file](wiki/2.-API-Configuration) and the API-Definition (Swagger/WSDL) itself. You can use [api-import](wiki/1.-How-to-get-started#import-apis-into-api-manager) to replicate that state into the API-Manager.  
 Optionally you can use [api-export](wiki/1.-How-to-get-started#export-existing-apis-from-a-running-api-manager) to generate the required configuration file based on existing APIs already configured in API-Manager.
+
+If something goes wrong, the tool automatically rolls back all changes it made so far to leave the API-Manager instance in a clean state.  
 
 ### Improve the API-Developer UX
 
