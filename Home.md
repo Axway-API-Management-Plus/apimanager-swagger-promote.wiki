@@ -1,6 +1,6 @@
 ### What is does
 
-This project helps you to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the ability to declare a "__desired__" API state, which will be replicated into the API-Manager to become the __actual__ API state.
+Swagger-Promote as a API-Manager CLI can either be used by the API-Service provider directly to replicate an API and it also helps to simplify the DevOps experience when using Axway API-Manager Version 7.x. It basically provides the ability to declare a "__desired__" API state, which will be replicated into the API-Manager to become the __actual__ API state.
 
 To achieve this the program compares the __desired__- with the __actual__-state and performs all necessary actions, using the API-Manager REST-API, to replicate the desired state into the API-Manager. This includes state-changes, re-publishing or deleting an API, etc.  
 
