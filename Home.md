@@ -10,14 +10,17 @@ To achieve this the program compares the __desired__- with the __actual__-state 
 - Quota-Management
 - and more
 
-The __desired__ state is declared using a [configuration file](wiki/2.-API-Configuration) and the API-Definition (Swagger/WSDL) itself. You can use [api-import](wiki/1.-How-to-get-started#import-apis-into-api-manager) to replicate that state into the API-Manager.  
-Optionally you can use [api-export](wiki/1.-How-to-get-started#export-existing-apis-from-a-running-api-manager) to generate the required configuration file based on existing APIs already configured in API-Manager.
+The __desired__ state is declared using a [configuration file](wiki/2.-API-Configuration) and the API-Definition (Swagger/WSDL) itself. You can use [api-import](wiki/1.-How-to-get-started#import-apis-into-api-manager) CLI to replicate that state into the API-Manager.  
+Optionally you can use the [api-export](wiki/1.-How-to-get-started#export-existing-apis-from-a-running-api-manager) CLI to generate the required configuration file based on existing APIs already configured in API-Manager.  
+
+If you would like to integrate Swagger-Promote into a pipeline for instance based on Jenkins read more here: [Jenkins Integration with GitHub & Bitbucket](9.-Jenkins-Integration-with-GitHub-&-Bitbucket)
 
 If something goes wrong, the tool automatically rolls back all changes it made so far to leave the API-Manager instance in a clean state.  
 
 ### Improve the API-Developer UX
 
-It helps to improve the API-Developer User-Experience, as it simplifies it's work massively. Once the program has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
+The ultimate goal is to improve the API-Developer User-Experience, as it simplifies it's work massively no matter if using as CLI, as part of a pipeline or both.  
+The following describes how the process for the API-Service provider is, once the Swagger-Promote has been integrated into a CI/CD-Pipeline the workflow for the API-Developer will be like this:
 1. API-Developer generates / creates the API-Swagger-Definition
 2. Additionally he maintains the API-Control to control API-Security, used Tags, Custom-Properties, ...
 3. When he commits his desired state into version-control it's realized by the CI/CD pipeline and replicated into API-Manager. [Learn more](wiki/9.-Jenkins-Integration-with-GitHub-&-Bitbucket) how to setup your pipeline.
